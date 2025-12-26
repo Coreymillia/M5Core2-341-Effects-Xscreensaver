@@ -1,0 +1,12 @@
+{
+  "name": "341 Effects Core2 - Ultimate Screensaver",
+  "version": "1.0",
+  "description": "Ultimate M5Stack Core2 Screensaver Collection - 341 Stunning Visual Effects including Plasma, Fractals, Particle Systems, 3D Simulations, Geometric Patterns, Abstract Animations, and Classic Screensaver Effects. Ported from Core1 with full Core2 compatibility. Button A: Next, Button B: Previous, Button C Hold: Auto-scroll. Touch-enabled interface optimized for Core2.",
+  "author": "CoreyMillia",
+  "category": "Visual/Entertainment",
+  "file": "M5Core2_341Effects_v1.0_MERGED.bin",
+  "bootloader": "0x1000",
+  "partition": "0x8000",
+  "app": "0x10000",
+  "chip": "esp32"
+}
