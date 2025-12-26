@@ -109,7 +109,11 @@ This project demonstrates the excellent compatibility between M5Stack Core1 and 
 
 ## 📄 License
 
-Open source project - feel free to modify, enhance, and share!
+License & Attribution
+This project ports effects originally from XScreensaver by Jamie Zawinski and contributors. The XScreensaver license permits modification and distribution for non-Windows platforms.
+
+Original XScreensaver: https://www.jwz.org/xscreensaver/
+License: MIT-compatible (no Windows restriction clause applies)
 
 ## 👨‍💻 Author
 
